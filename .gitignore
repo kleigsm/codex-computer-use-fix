@@ -1,0 +1,14 @@
+*.log
+*.tmp
+*.bak
+codex-*-repack/
+cu-*/
+work-*/
+artifacts/
+backups/
+node_modules/
+.DS_Store
+Thumbs.db
+*.pem
+*.pfx
+auth.json
